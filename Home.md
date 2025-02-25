@@ -1,6 +1,6 @@
-**# LAUNDRIFY**
-**## PROJECT ROADMAP**
-**### 1. Goals and Objectives.**
+**LAUNDRIFY**
+**PROJECT ROADMAP**
+**1. Goals and Objectives.**
 Goal 1: Enhance Customer Control Over Deliveries
 •	Objective 1.1: Implement a delivery scheduling feature that allows customers to select preferred delivery dates and times, ensuring convenience and flexibility.
 Goal 2: Improve Transparency and Accountability
