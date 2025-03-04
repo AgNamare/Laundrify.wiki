@@ -19,7 +19,7 @@ cd laundrify
 
 ### Install Dependencies
 ```bash
-npm install  # or yarn install
+npm install  
 ```
 
 ### Run the Application Locally
@@ -34,8 +34,6 @@ npm start
 ### Branching Strategy
 - **main** – Stable, production-ready branch
 - **development** – Active development branch
-- **feature/branch-name** – New features or fixes
-- **hotfix/branch-name** – Urgent fixes for production
 
 ### Pull Request Guidelines
 1. Create a new branch from `development`
@@ -92,7 +90,7 @@ Deployment will be automated using **CI/CD**. Currently, deployments are manual:
 ```bash
 npm run build
 ```
-2. Deploy to a server/cloud platform (e.g., Vercel, AWS, DigitalOcean, or Firebase Hosting).
+2. Deploy to a server/cloud platform.
 3. Monitor logs for errors.
 
 ---
@@ -119,8 +117,6 @@ npm run build
 
 ### Code Style Guidelines
 - Use **Prettier** for formatting
-- Follow **ESLint** rules
-- Write unit tests for new features
 
 ---
 
