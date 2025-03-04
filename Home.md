@@ -3,16 +3,6 @@
 ## Overview
 Laundrify is a platform that connects users with laundromats, allowing them to schedule laundry services, make payments, and track orders. The platform integrates multiple laundromats and provides seamless service booking.
 
-## Table of Contents
-- [[Getting Started](https://chatgpt.com/c/67c6bdfd-c34c-8005-ad36-673465433315#getting-started)](#getting-started)
-- [[Development Workflow](https://chatgpt.com/c/67c6bdfd-c34c-8005-ad36-673465433315#development-workflow)](#development-workflow)
-- [[CI/CD Pipeline](https://chatgpt.com/c/67c6bdfd-c34c-8005-ad36-673465433315#cicd-pipeline)](#cicd-pipeline)
-- [[Deployment Guide](https://chatgpt.com/c/67c6bdfd-c34c-8005-ad36-673465433315#deployment-guide)](#deployment-guide)
-- [[Troubleshooting](https://chatgpt.com/c/67c6bdfd-c34c-8005-ad36-673465433315#troubleshooting)](#troubleshooting)
-- [[Contributing](https://chatgpt.com/c/67c6bdfd-c34c-8005-ad36-673465433315#contributing)](#contributing)
-
----
-
 ## Getting Started
 
 ### Prerequisites
